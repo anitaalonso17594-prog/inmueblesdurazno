@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inmuebles Durazno</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+header {
+    background: black;
+    color: gold;
+    text-align: center;
+    padding: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.propiedad {
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.propiedad img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.contenido {
+    padding: 15px;
+}
+
+.precio {
+    color: goldenrod;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.whatsapp {
+    display: block;
+    text-align: center;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏡 Inmuebles Durazno</h1>
+    <p>Compra y venta de propiedades</p>
+</header>
+
+<div class="container">
+
+    <div class="propiedad">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+        <div class="contenido">
+            <h2>Chacra en venta 🌿</h2>
+            <p>5 hectáreas con agua y luz. Excelente ubicación.</p>
+            <p class="precio">USD 75.000</p>
+            <button onclick="whatsapp()">Consultar</button>
+        </div>
+    </div>
+
+    <div class="propiedad">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa">
+        <div class="contenido">
+            <h2>Terreno 50.000 m² 📍</h2>
+            <p>Ideal para inversión o fraccionamiento.</p>
+            <p class="precio">Gran oportunidad</p>
+            <button onclick="whatsapp()">Consultar</button>
+        </div>
+    </div>
+
+    <a class="whatsapp" href="https://wa.me/59899361089" target="_blank">
+        📲 Escribinos por WhatsApp
+    </a>
+
+</div>
+
+<footer>
+    📞 099 361 089
+</footer>
+
+<script>
+function whatsapp() {
+    window.open("https://wa.me/59899361089", "_blank");
+}
+</script>
+
+</body>
+</html>
